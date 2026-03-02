@@ -1,0 +1,46 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.coverage.*
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+*.log
+.env
+.output/
+output/*
+!output/.gitkeep
+
+# Database
+*.db
+*.sqlite3
+*.sqlite3-journal
+
+# Project specific
+*.csv
+!seeds/*.sql
+
+# Git
+*.orig
+*.bak
